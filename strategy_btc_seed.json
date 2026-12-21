@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-18T14:35:15Z",
+  "last_updated": "2026-12-21T17:27:24Z",
   "source": "bitbo.io/treasuries/microstrategy (BitcoinTreasuries.com)",
   "entity": "Strategy Inc (MSTR)",
   "cik": "0001050446",
   "summary": {
-    "total_btc": 853500,
-    "total_cost_usd": 64153454664,
-    "avg_cost_per_btc": 75165,
-    "total_purchase_events": 123
+    "total_btc": 855000,
+    "total_cost_usd": 64221454664,
+    "avg_cost_per_btc": 75113,
+    "total_purchase_events": 124
   },
   "purchases": [
     {
@@ -992,6 +992,14 @@
       "avg_price": 48000,
       "total_usd": 24000000,
       "cumulative_btc": 853500,
+      "funding": "atm"
+    },
+    {
+      "date": "2026-12-21",
+      "btc": 1500,
+      "avg_price": 45333,
+      "total_usd": 68000000,
+      "cumulative_btc": 855000,
       "funding": "atm"
     }
   ]
