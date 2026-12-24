@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-23T15:25:17Z",
+  "last_updated": "2026-12-24T15:18:23Z",
   "source": "BTC & MSTR prices: yfinance (CSV cached), mNAV: calculated",
   "current": {
-    "date": "2026-12-23",
-    "btc_price": 46265.51,
-    "mstr_price": 58.93,
-    "mnav": 0.812,
+    "date": "2026-12-24",
+    "btc_price": 49171.31,
+    "mstr_price": 64.74,
+    "mnav": 0.815,
     "btc_held": 761068,
     "shares": 325000000
   },
@@ -12812,9 +12812,17 @@
     },
     {
       "date": "2026-12-23",
-      "btc_price": 46265.51,
-      "mstr_price": 58.93,
-      "mnav": 0.812,
+      "btc_price": 46998.79,
+      "mstr_price": 61.41,
+      "mnav": 0.822,
+      "btc_held": 761068,
+      "shares": 325000000
+    },
+    {
+      "date": "2026-12-24",
+      "btc_price": 49171.31,
+      "mstr_price": 64.74,
+      "mnav": 0.815,
       "btc_held": 761068,
       "shares": 325000000
     }
